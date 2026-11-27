@@ -9,7 +9,7 @@ window.ORIENTE = {
   tiktok: '',          // ej: 'https://www.tiktok.com/@airpodsoriente'
 
   // Medición (solo se activa si el visitante acepta)
-  ga4: '',             // Google Analytics 4, ej: 'G-XXXXXXXXXX'
+  ga4: 'G-VDD185MRR5', // Google Analytics 4
   metaPixel: '',       // Pixel de Meta, ej: '123456789012345'
   tiktokPixel: '',     // Pixel de TikTok, ej: 'CXXXXXXXXXXXXXXX'
 
