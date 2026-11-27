@@ -11,7 +11,7 @@ window.ORIENTE = {
   // Medición (solo se activa si el visitante acepta)
   ga4: 'G-VDD185MRR5', // Google Analytics 4
   metaPixel: '1667492838118877', // Pixel de Meta "AirPods Oriente - Web"
-  tiktokPixel: '',     // Pixel de TikTok, ej: 'CXXXXXXXXXXXXXXX'
+  tiktokPixel: 'DC4VMF3C77U0A5LSPUUG', // Pixel de TikTok "AirPods Oriente - Web"
 
   envioGratisDesde: 150000
 };
