@@ -6,7 +6,7 @@
 window.ORIENTE = {
   whatsapp: '573000784491',
   instagram: 'https://www.instagram.com/airpodsoriente/',
-  tiktok: '',          // ej: 'https://www.tiktok.com/@airpodsoriente'
+  tiktok: 'https://www.tiktok.com/@airpodsorientee',
 
   // Medición (solo se activa si el visitante acepta)
   ga4: 'G-VDD185MRR5', // Google Analytics 4
