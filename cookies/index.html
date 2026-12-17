@@ -21,6 +21,7 @@
     <p>Para recordar los productos que eliges, el catálogo guarda en el almacenamiento local de tu navegador una selección con identificadores de producto y cantidades. No guardamos tu nombre en este registro del carrito.</p>
     <table><thead><tr><th>Clave</th><th>Finalidad</th><th>Duración</th></tr></thead><tbody>
       <tr><td>oriente-selection</td><td>Recordar los productos y las cantidades del carrito.</td><td>Hasta que elimines la selección o los datos del sitio.</td></tr>
+      <tr><td>oriente-seen</td><td>Recordar los últimos 6 productos que abriste, para mostrártelos en tu próxima visita. No sale de tu dispositivo.</td><td>Hasta que borres la selección o los datos del sitio.</td></tr>
       <tr><td>oriente-storage-notice</td><td>Recordar que cerraste el aviso informativo.</td><td>Durante la sesión de la pestaña.</td></tr>
       <tr><td>oriente-consent</td><td>Recordar si aceptaste o no la medición de visitas.</td><td>Hasta que la cambies o borres los datos del sitio.</td></tr>
     </tbody></table>
@@ -66,7 +67,7 @@
   }
   draw();
   document.getElementById('clear-storage').onclick=function(){
-    try{localStorage.removeItem('oriente-selection');sessionStorage.removeItem('oriente-storage-notice');document.getElementById('clear-msg').textContent='Selección borrada. Al volver a abrir la tienda, el carrito estará vacío.';}catch(e){}
+    try{localStorage.removeItem('oriente-selection');localStorage.removeItem('oriente-seen');sessionStorage.removeItem('oriente-storage-notice');document.getElementById('clear-msg').textContent='Selección borrada. Al volver a abrir la tienda, el carrito estará vacío.';}catch(e){}
   };
 })();
 </script>
