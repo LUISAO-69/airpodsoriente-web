@@ -217,3 +217,21 @@
   #moment-stage>*{animation:momento .4s cubic-bezier(.2,.8,.2,1)}
   @keyframes momento{from{opacity:.2;transform:translateY(8px)}to{opacity:1;transform:none}}
 }
+
+/* Producto que se levanta (assets/anim.js) */
+.has-lift.product-photo>img,.has-lift.product-photo:hover>img{transform:none;transition:opacity .12s}
+.lift{position:absolute;opacity:0;pointer-events:none;mix-blend-mode:multiply;transition:opacity .12s}
+.lift>div{position:absolute}
+.lift-base{inset:0}
+.lift img{display:block;width:100%;height:100%;max-width:none;max-height:none;-webkit-user-select:none;user-select:none}
+.lift-on>.lift{opacity:1}
+.has-lift.lift-on>img,.has-lift.lift-on:hover>img{opacity:0}
+.lift-item{transition:transform .55s cubic-bezier(.5,0,.2,1)}
+.lift-on .lift-item{will-change:transform}
+.lift-up .lift-item{transform:var(--to);transition:transform .95s cubic-bezier(.2,.9,.25,1.06) var(--wait,130ms)}
+.lift-up .lift-item img{animation:flota 2.8s ease-in-out infinite alternate}
+@keyframes flota{from{transform:none}to{transform:translateY(-3.5%) rotate(1.2deg)}}
+.product-photo,.season-photo{-webkit-tap-highlight-color:transparent;-webkit-touch-callout:none}
+/* Encabezado en pantallas muy angostas */
+@media(max-width:360px){.header .brand{width:96px;height:42px}.header .brand img{width:96px;height:96px;transform:translateY(-27px)}.header .nav-actions{gap:0}.header .brand-lockup{gap:6px}}
+.season-photo>img{mix-blend-mode:multiply}
